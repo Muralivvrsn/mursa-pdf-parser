@@ -1,6 +1,6 @@
 {
   "name": "mursa-pdf-parser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A comprehensive PDF parsing library for Node.js - extract text, metadata, images, and full PDF object access",
   "main": "src/index.js",
   "type": "module",

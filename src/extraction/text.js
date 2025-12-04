@@ -60,7 +60,9 @@ export class TextExtractor {
 
     // Get resources for font information
     const resources = this.parser.resolveReference(page.get('Resources'));
-    const fonts = resources?.get?.('Font');
+    const fontsRef = resources?.get?.('Font');
+    // Fonts can be a direct dictionary or a reference - resolve it
+    const fonts = this.parser.resolveReference(fontsRef);
 
     // Get content streams
     const streams = this.getContentStreams(contents);
