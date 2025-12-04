@@ -1,0 +1,52 @@
+{
+  "name": "mursa-pdf-parser",
+  "version": "1.0.0",
+  "description": "A comprehensive PDF parsing library for Node.js - extract text, metadata, images, and full PDF object access",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "example": "node examples/basic-usage.js"
+  },
+  "keywords": [
+    "pdf",
+    "parser",
+    "pdf-parser",
+    "text-extraction",
+    "metadata",
+    "image-extraction",
+    "document",
+    "mursa",
+    "pdf-text",
+    "pdf-images",
+    "pdf-metadata",
+    "document-parser"
+  ],
+  "author": "Murali",
+  "license": "MIT",
+  "dependencies": {
+    "pako": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muralivvrsn/mursa-pdf-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Muralivvrsn/mursa-pdf-parser/issues"
+  },
+  "homepage": "https://github.com/Muralivvrsn/mursa-pdf-parser#readme",
+  "files": [
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ]
+}
